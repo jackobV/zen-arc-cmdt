@@ -1,0 +1,20 @@
+{
+  "manifest_version": 2,
+  "name": "Arc-style Cmd+T",
+  "description": "Cmd+T with nothing typed lists only the recent tabs of the current space, previous tab pre-selected, so Cmd+T then Enter jumps back like in Arc.",
+  "version": "1.0.0",
+  "browser_specific_settings": {
+    "gecko": { "id": "arc-cmdt@local" }
+  },
+  "experiment_apis": {
+    "arcCmdt": {
+      "schema": "schema.json",
+      "parent": {
+        "scopes": ["addon_parent"],
+        "paths": [["arcCmdt"]],
+        "script": "parent.js",
+        "events": ["startup"]
+      }
+    }
+  }
+}

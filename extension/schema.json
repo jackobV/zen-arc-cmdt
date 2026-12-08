@@ -1,0 +1,7 @@
+[
+  {
+    "namespace": "arcCmdt",
+    "description": "Arc-style Cmd+T. Works on its own at startup; exposes no functions.",
+    "functions": []
+  }
+]
